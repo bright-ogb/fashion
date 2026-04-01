@@ -1,0 +1,307 @@
+body{
+    font-family: "Poppins", sans-serif;
+    background:#fafafa;
+}
+
+
+
+h1,h2,h3,h4{
+    font-family: "Playfair Display", serif;
+}
+
+.luxury-navbar{
+    background:white;
+    box-shadow:0 3px 20px rgba(0,0,0,0.08);
+
+}
+
+.luxury-navbar .nav-link{
+    font-weight:500;
+    color:#333;
+    margin:0 10px;
+    position:relative;
+}
+
+.luxury-navbar .nav-link::after{
+    content:"";
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:black;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+.luxury-navbar .nav-link:hover::after{
+    width:100%;
+}
+
+.logo{
+    height:45px;
+}
+
+.trend-card{
+text-align:center;
+transition:0.4s;
+}
+
+.trend-card img{
+border-radius:10px;
+}
+
+.trend-card:hover{
+transform:translateY(-10px);
+}
+
+.trend-card h5{
+margin-top:10px;
+}
+
+.hero{
+    height:100vh;
+}
+
+.hero-video{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-overlay{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+    z-index:2;
+}
+
+.hero h1{
+    font-size:60px;
+    letter-spacing:2px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.book-button{
+    padding:14px 35px;
+    border-radius:30px;
+    transition:0.4s;
+}
+
+.book-button:hover{
+    transform:scale(1.05);
+}
+
+.product-card{
+text-align:center;
+padding:15px;
+background:white;
+border-radius:10px;
+transition:0.4s;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.product-card img{
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.category-section{
+    padding:80px 0;
+}
+
+.category-container{
+    display:flex;
+    gap:25px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.category-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.category-card img{
+    width:350px;
+    height:420px;
+    object-fit:cover;
+    transition:0.6s;
+}
+
+.category-card:hover img{
+    transform:scale(1.1);
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    transition:0.5s;
+}
+
+.category-card:hover .overlay{
+    opacity:1;
+}
+
+.category-btn{
+    background:white;
+    padding:10px 25px;
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+}
+
+.gallery-img{
+    width:100%;
+    border-radius:8px;
+    transition:0.5s;
+}
+
+.gallery-img:hover{
+    transform:scale(1.05);
+}
+
+.img-a a{
+    text-decoration:none;
+    font-weight:500;
+    color:#111;
+}
+
+.gallery-btn .btn{
+    padding:12px 35px;
+    border-radius:30px;
+}
+
+.about-h{
+    line-height:1.8;
+}
+
+.about-h h2{
+    font-size:38px;
+}
+
+.ceo img{
+    border-radius:10px;
+}
+
+.review{
+    background:#f9f9f9;
+}
+
+.review-card{
+    transition:0.4s;
+}
+
+.review-card:hover{
+    transform:translateY(-10px);
+}
+
+.quick-links{
+    background:#111;
+}
+
+.quick-links a{
+    transition:0.3s;
+}
+
+.quick-links a:hover{
+    color:#c5a47e !important;
+}
+.newsletter-section{
+background:blac;
+color:;
+padding:80px 20px;
+}
+
+.newsletter-form{
+display:flex;
+justify-content:center;
+max-width:500px;
+margin:auto;
+}
+
+.newsletter-form input{
+flex:1;
+padding:12px;
+border:none;
+outline:none;
+}
+
+.newsletter-form button{
+background:white;
+color:black;
+border:none;
+padding:12px 25px;
+font-weight:bold;
+cursor:pointer;
+}
+.whatsapp-float{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:60px;
+    height:60px;
+    background:#25D366;
+    color:white;
+    font-size:28px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    z-index:999;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+}
+
+section{
+    padding-top:80px;
+    padding-bottom:80px;
+}
+
+.lookbook{
+height:70vh;
+background:url("../image/tops/Nola\ 1.jpg") top/cover no-repeat;
+position:relative;
+margin:80px 0;
+
+}
+
+.lookbook-overlay{
+background:rgba(0,0,0,0.6);
+width:100%;
+height:100%;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.lookbook-content{
+color:white;
+}
+
+.lookbook-content h2{
+font-size:48px;
+margin-bottom:10px;
+}
